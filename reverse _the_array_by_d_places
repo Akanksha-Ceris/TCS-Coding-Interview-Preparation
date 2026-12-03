@@ -1,0 +1,5 @@
+n = len(arr)
+d = d%n
+arr[:d]= arr[:d][::-1]
+arr[d:] = arr[d:][::-1]
+reverse(arr)
