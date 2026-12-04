@@ -1,0 +1,4 @@
+class Solution:
+    def reverseString(self,s:str) -> str:
+         return s[:: -1] # so i am using slincing here which is a concept in pyhton
+     
