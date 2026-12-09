@@ -1,0 +1,10 @@
+ans = 0
+for num in arr:
+     ans = num ^ ans
+return ans
+# pseudo code
+arr = [3,4,3,5,5]
+ans = 0
+ for i in arr:
+    ans = ans ^ i 
+ return ans
