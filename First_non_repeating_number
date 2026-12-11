@@ -1,0 +1,5 @@
+for ch in s: 
+    count = s.count(ch)
+    if count == 1:
+       return ch
+return '$'
