@@ -1,0 +1,8 @@
+n = int (s)
+s = str(s)
+count = 0 
+for ch in s:
+     digit = int(ch)
+     if digit != 0 and   n % digit  == 0:
+        count += 1
+return count
