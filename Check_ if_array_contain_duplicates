@@ -1,0 +1,5 @@
+s = set(arr)
+if len(s) < len(arr):
+   return True
+else:
+return False
