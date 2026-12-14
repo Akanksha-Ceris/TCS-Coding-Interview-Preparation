@@ -1,0 +1,10 @@
+if len(s1) != len(s2:
+    return False
+return s2 in (s1+s2)
+ # but this soln is not going to pass all test cases
+# i think i have to try second  one it may be .. pass but chatgpt says that this will alos gona fail 
+ # but i have to try this soln also
+if len(s1) != len(s2):
+     return False
+temp = s1 + s2
+return s2 in temp
