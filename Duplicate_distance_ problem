@@ -1,0 +1,10 @@
+seen = {}
+for i in range(len(arr)):
+  if arr[i]  in seen:
+      distance = i - seen[arr[i]]
+      if distance <= k:
+          return True
+  seen[arr[i]] = i
+return False  
+  
+  
