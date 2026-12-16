@@ -1,0 +1,18 @@
+# this  is a 3 sum_closet leetcode problem
+nums.sort()
+n = len(nums)
+closet = num[0] + nums[1] + nums[2]
+for  i in range(n-2):
+     left = i +1
+     right = n -2
+     while left< right:
+           curr_sum = nums[i] + nums[left] + nums[right]
+           if abs(curr_sum  - target) < (curr_sum - closet):
+                  curr_sum = clsoet
+           if curr_sum < target: 
+                  left += 1
+           elif curr_sum > target:
+                  right -= 1
+           else:
+               return curr_sum
+ return closet              
